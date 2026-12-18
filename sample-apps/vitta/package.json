@@ -27,7 +27,7 @@
     "@nitrostack/cli": "^1.0.14",
     "@types/node": "^22.10.0",
     "typescript": "^5.3.3",
-    "vitest": "^2.1.9",
+    "vitest": "^5.1.2",
     "tsx": "^4.19.2"
   },
   "author": "The Beetles - Amrita University Amritapuri",
